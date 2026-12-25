@@ -75,7 +75,7 @@ No API key is required as the OpenLibrary API is free and open.
 
 ### Requirements
 
-- .NET 9.0 SDK
+- .NET 11.0 SDK
 - Jellyfin 10.9.0 or higher
 
 ### Build Steps
@@ -86,7 +86,7 @@ cd jellyfin-plugin-openlibrary
 dotnet build
 ```
 
-The compiled plugin will be in `Jellyfin.Plugin.OpenLibrary/bin/Debug/net9.0/`.
+The compiled plugin will be in `Jellyfin.Plugin.OpenLibrary/bin/Debug/net11.0/`.
 
 ## Contributing
 
